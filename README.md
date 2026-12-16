@@ -45,11 +45,11 @@
 
 <hr />
 
-<p align="left">
+<!-- <p align="left">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
     <img src="https://github-profile-trophy.vercel.app/?username=Fatama-Bristy&theme=juicyfresh&column=7&margin-w=15" alt="Fatama-Bristy GitHub Trophies" />
   </a>
-</p>
+</p> -->
 
 <br />
 <p align="left">
